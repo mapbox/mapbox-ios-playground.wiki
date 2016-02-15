@@ -31,3 +31,5 @@ Ideas:
 ```
 
 **1:53PM** Finished scrum: going to focus on adding an annotation to the map view
+
+**2:25PM** Got the annotation working, returning to designcode. Bought Sketch Mirror.
