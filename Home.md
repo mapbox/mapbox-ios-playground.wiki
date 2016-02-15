@@ -15,3 +15,17 @@ Ideas:
 **12:47PM** begin mission: add a button that tilts the map
 
 **12:56PM** added the button, able print(). Dragged an action from the button's "Touch Up Inside" (ugh) outlet into the controller and used `print`.
+
+**1:15PM** successfully implemented the ability to toggle map pitch!
+
+```swift
+    @IBAction func tiltButton(sender: AnyObject) {
+        let newCamera = myMap.camera;
+        if (newCamera.pitch == 60.0) {
+            newCamera.pitch = 0.0;
+        } else {
+            newCamera.pitch = 60.0;
+        }
+        myMap.camera = newCamera;
+    }
+```
