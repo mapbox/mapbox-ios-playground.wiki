@@ -29,3 +29,5 @@ Ideas:
         myMap.camera = newCamera;
     }
 ```
+
+**1:53PM** Finished scrum: going to focus on adding an annotation to the map view
