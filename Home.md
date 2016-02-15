@@ -11,3 +11,7 @@ Ideas:
 **11:57AM** read through the first chapter of designcode. It's a lot of design advice, most of which I've read before. Proceeded to start up the POI project again. Starting with a storyboard, a map as the whole view. Connected an outlet to the code by control-dragging from the interface builder to the view. This lets me access the map from code-land.
 
 **12:44PM** getting a little lost reviewing documentation and seeing room for improvement. The docs are decent, though, powered by [Jazzy](https://github.com/realm/jazzy) which does JSDoc-ish generation.
+
+**12:47PM** begin mission: add a button that tilts the map
+
+**12:56PM** added the button, able print(). Dragged an action from the button's "Touch Up Inside" (ugh) outlet into the controller and used `print`.
