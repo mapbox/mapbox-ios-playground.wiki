@@ -35,3 +35,5 @@ Ideas:
 **2:25PM** Got the annotation working, returning to designcode. Bought Sketch Mirror.
 
 **2:52PM** waiting on a volume license to sketch. Reading the Swift chapter of design code. Reading about Navigation Controllers, thinking about attacking the running map example first.
+
+**4:01PM** Watched two screencasts from designcode about storyboards and segues. It suggests an aggressive use of the [Spring](https://github.com/mengto/spring) library to connect views by modal segues alone, which seems a bit like cheating. I think my app will need a navigation controller instead.
