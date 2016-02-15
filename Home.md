@@ -34,4 +34,4 @@ Ideas:
 
 **2:25PM** Got the annotation working, returning to designcode. Bought Sketch Mirror.
 
-**2:52PM** waiting on a volume license to sketch. Reading the Swift chapter of design code
+**2:52PM** waiting on a volume license to sketch. Reading the Swift chapter of design code. Reading about Navigation Controllers, thinking about attacking the running map example first.
