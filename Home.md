@@ -1,3 +1,7 @@
+### February 16, 2016
+
+Morning was spent working on a presentation on Flow. Now working on understanding delegation and loading data.
+
 ### February 15, 2016
 
 First full day of working on mobile. I'm reading [designcode.io](https://designcode.io/) as prep. Will have a minor distraction preparing a [talk for a meetup tomorrow about Flow](http://www.meetup.com/React-DC/events/228789414/).
