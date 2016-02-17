@@ -1,3 +1,9 @@
+### February 17, 2016
+
+Created [artboards for a running app](https://github.com/mapbox/mapbox-ios-playground/blob/master/mocks/artboards.pdf) and a zip code chooser app: this involved learning a bit of [Sketch 3](https://www.sketchapp.com/), which was fun but my version of the app has a [crippling bug](http://sketchtalk.io/discussion/1671/undo-woes) that keeps me from using undo/redo. Pretty tough.
+
+But good news! Got a [first draft of the zipcode chooser](https://github.com/mapbox/mapbox-ios-playground/tree/master/VisualZipCode) - showing a map, with a text field, label, event listener, and auto layout working in concert. Making the layout adjust to the keyboard height was tricky - auto layout is smart, but in both cases where I was struggling for 'what to do' wrt connecting UI components to code, all I really needed was a ctrl-click to add an outlet, or drag an action to the code. So good news. The goal tomorrow is to implement the core of a [zipdecode](http://benfry.com/zipdecode/)-alike, which will involve writing some fun Swift!
+
 ### February 16, 2016
 
 Morning was spent working on a presentation on Flow. Now working on understanding delegation and loading data.
