@@ -6,7 +6,7 @@
 * Parsed it as CSV with SwiftCSV
 * Filtered it by startsWith [ref](https://www.weheartswift.com/higher-order-functions-map-filter-reduce-and-more/)
 
-[Imgur](http://i.imgur.com/vLK3I0a.gifv)
+![Imgur](http://i.imgur.com/vLK3I0a.gifv)
 
 First app complete! It's like [zipdecode](http://benfry.com/zipdecode/) but with extent.
 
