@@ -6,6 +6,10 @@
 * Parsed it as CSV with SwiftCSV
 * Filtered it by startsWith [ref](https://www.weheartswift.com/higher-order-functions-map-filter-reduce-and-more/)
 
+[Imgur](http://i.imgur.com/vLK3I0a.gifv)
+
+First app complete! It's like [zipdecode](http://benfry.com/zipdecode/) but with extent.
+
 ### February 17, 2016
 
 Created [artboards for a running app](https://github.com/mapbox/mapbox-ios-playground/blob/master/mocks/artboards.pdf) and a zip code chooser app: this involved learning a bit of [Sketch 3](https://www.sketchapp.com/), which was fun but my version of the app has a [crippling bug](http://sketchtalk.io/discussion/1671/undo-woes) that keeps me from using undo/redo. Pretty tough.
