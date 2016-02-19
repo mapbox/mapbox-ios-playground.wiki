@@ -1,3 +1,10 @@
+### February 19, 2016
+
+Today trying to dive deeper into Swift! Implementing [great circle calculation](https://github.com/mapbox/mapbox-gl-native/issues/1726).
+
+* Structs in Swift can have methods, unlike structs in C++
+* Ranges are weird: I want to use them as values and their usage in for loops makes them _look_ like values, but I don't think they actually are.
+
 ### February 18, 2016
 
 **1:51PM** Things are going really well today: struggled for a while getting Alamofire and SwiftCSV to play nice, but today:
